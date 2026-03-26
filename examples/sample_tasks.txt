@@ -1,0 +1,4 @@
+- Need a workflow to classify incoming support tickets and assign urgency.
+- Build a simple lead qualification pipeline for new inbound prospects.
+- Extract key fields from raw PDF text and convert them into clean JSON.
+- Create an automation flow for routing AI agent tasks to the right team.
